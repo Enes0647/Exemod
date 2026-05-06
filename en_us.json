@@ -1,0 +1,20 @@
+{
+  "key.categories.superop": "Super OP Mod",
+  "key.superop.g": "Işınlanma (TP)",
+  "key.superop.j": "İlahi Gezgin",
+  "key.superop.k": "Kudret",
+  "key.superop.l": "İlahi Koruma",
+  "key.superop.s": "Altıncı His",
+  "key.superop.i": "Sezgi Modu",
+  "key.superop.comma": "Zaman Durdurma",
+  "key.superop.enter": "Etkinleştirme",
+  "key.superop.numpad_multiply": "Gece Görüşü",
+  "key.superop.numpad_subtract": "Waypoint Ata",
+  "key.superop.numpad_add": "Waypoint TP",
+  "key.superop.numpad_0": "Son Ölüm TP",
+  "key.superop.b": "Mod Değiştir",
+  "key.superop.z": "Yetenek Z",
+  "key.superop.x": "Yetenek X",
+  "key.superop.c": "Yetenek C",
+  "key.superop.v": "Yetenek V"
+}

@@ -1,0 +1,155 @@
+Senden Bir minecraft forge 1.20.1 modu yazmanı istiyecem. Intellij idea kullanacam, Öncelikle Mod şöyle çalışacak, Sadece belirli bir kullanıcıda özel OP güçler ve skiller verecek, Şimdi oluşturacağımız moddan bahsadecem.
+
+Bu Mod Süper Op Güçler Verirken Öncelike etkinleşmesi için şunları karşılaması gerekiyor. Kullanıcının oyuncu adı 06Enes47 mi? eğer isim uyuşuyorsa 1. if tamam. 2. if için 06Enes47 adlı kullanıcı eğer chate "3ne$@rda" kodunu girerse ama komut olarak değil, yazı olarak, normal sohbete yazar gibi, şifre girildiyse chati okumayı bırakır ve bazı efektler ile kullanıcın güçleri devreye girer. bu güçler belirli tuş atamalarına sahip ve tuşlara basınca bazı belirli eventler gerçekleşiyor. Şimdi tuşlar ve atılı olduğu yetenekleri belirtiyorum;
+
+NOT: toggle sistemli demek belirtiğim şeyleri açıp kapanabildiği anlamına gelir ve hiçbir skillde cooldown sistemi yoktur. tüm skiller spamlanabilir.
+
+G: (TP) kullanıcıyı 10 blok ileriye ışınlar, baktığı yöne doğru kameraya göre 10 blok ışınlar, cooldown yok.
+
+J: (İlahi Gezgin) toggle sistemli. Etkinleştirilince kullanıcı yürüdüğünde eğer altındaki blok su ise buza çevirir, lav ise obsidiyene çevirir, aynı zamanda bu yetenek etkinkende kullanıcıya hasar veren bloklar artık kullanıcıya hasar veremeyecek. listedeki bloklar; magma bloğu, dikit, kamp ateşi; debuff veren bloklardanda etkilenmeyecek yani ruh kumu, bal bloğu, slime bloğu, örümcek ağı ve bunun gibi zarar verecek bloklar devre dışı bırakılmıştır.
+
+K: (Kudret) toggle sistemli. Kudret modu açıkken kullanıcının canı 10 kalpten 50 kalpe çıkacak ve max aldığı altın kalp sayısı 20 ye kadar artıralacak, aynı zamanda kullanıcı normal vurduğu hasarın 5 katını vuracak, yani kullanıcı demir baltayla zombiyi 3 vurşuta kesiyorsa kudretle tek atacak seviye gelecek, yani bildiğimiz kullanıcnın /attribue değerleri değişecek, kazma hzı 3 katına çıkarılacak, hızı 3 katına ,zıplaması 3 katına çıkacak ama eğilirken normal zıplama ve koşma değerlerine sahip olacak , suda nefes alabilecek, lavda yanmayıp alev efektleri ekrana vurmazkende aynı zamanda lavda suda yüzebiliyormuş gibi yüzebilecek, yenilenme gücü 4 katına çıkacak,  aynı zamanda kullanıcı artık geri tepmesi kaldıralacak kudret modu açıkken ve yanma ile fall damage etkilemeyecek kullanıcıyı.
+
+L: (İlahi Koruma) toggle sistemli. İlahi koruma açıkken kullanıcı her saldırıya karşı ölümsüzdür, Kullanıcının 3 Blok etrafına kimse yaklaşamaz, hiçbir entity,projectile,katı,sıvı,gaz yaklaşamaz veya içinden geçemez, eğer su,lav gibi şeyler yaklaşırsa yön değiştirecek, ok gibi fırlatın şeyler varsa sekecek, tnt, mob, entity ler yaklaşmaya çalışırsa hiçbir şekilde yaklaşamayacak, suya veya lav gibi sıvı bloklarına girmeye çalışıcaksa yok olacak, yükseklikten düşerken ilahi koruma açıksa düşmeye 5 blok kala yavaşlayacak ve yere deyene kadar yavaşlamaya devam edecek ve böylece yükseklik haşarıda engellenmiş olacak, aynı zamanda  eğer bir entity yaklaşmaya çalışırken kullanıcının ilahi koruması ile bir duvar arasında kalırsa ve kullanıcıyı yaklaşmaya çalışırsa entity sıkışacak, hiçbişi yapamayacak ve ezilerek ölecek ve ezilirken entitynin canı farketmezmisin ister 100 kalp ister 1 kalp olsun, ezilirken 10 vuruşta ölecek, ilahi koruma açıkken ilahi gezgin otomatikman devre dışı kalacak ve kudret modunun lava ve suya yaptığı etkiler devre dışı kalacak.
+
+
+
+Ş: (Altıncı His) toggle sistemli: altıncı his açıkken bir şey fiziksel olaraka zarar vermeye çalışırsa Dodge atacak, eğer fiziksel olarak bişi hasar vurmaya çalışırsa kaçacak, mesala bir entity,player veya mob yakın menzil kılıç veya yumruk gibi yakın menzilli saldırmaya çalışırsa x ve z koordinatlarında random 1 blok tp atıp hasarı nötr edip hasar almayacak(hasarın gücü ne kadar olursa olsun) eğer menzili saldırı gelirse mesala ok,mızrak,alev topu gibi menzili saldırılara denk gelirse 5x5x5 alanda random tp atacak ve hasardan kaçmış olacak, eğer patlama hasarı ise mesala end kristali, yatak[kısıtlı oyun tasarımcısı] tnt gibi patlamalara denk gelirse 10x5x10 alanda tp atacak ve hasardan kaçmış olacak. ama eğer iksir, komut, büyü tarzı bir şey ise ve hitbox alanı taramayı geçerse Dodge atamayacak, NOT: random tp atarken blokların içine girmemesine emin olacak, her zaman tp atacağı yer air yani boşluk olacak.
+kısaca tüm fiziksel hasarları engellemiş olacak.
+
+
+
+İ: (Sezgi Modu) toggle sistemli: eğer sezgi modu açık ise kullanıcı etraftaki 20x10x20 alandaki her entityi görebilecek, ama şöyle görecek, eğer kullanıcının baktığı yerde duvarların arkası dahil o nesne bir mob ise algıladığı moblara doğru bir orta hafif saydam bir parlama görecek, bu parlama mobun büyüklüğüne göre boyut değiştirebilecek, ama parlamanın opaklığı ne çok olmayacak nede az olmayacak.
+Parlama Client Tarafı Yani Kullanıcı sadece bu hafif parlama efektlerini görebilecek
+
+
+
+Virgül Tuşu: (Zaman Durdurma) toggle sistemli: kullanıcı zamanı durdurursa her şey donacak. Zaman Durmuş Olacak, Yani Kısaca /tick freze komudu gerçekleşmiş olacak, tekrar açınca tekrar başlayacak
+NOT: forge 1.20.1 de /tick komudu yok ama genede /tick freze komuduna en yakın benzeyecek şekilde yap
+
+
+
+Enter: (Etkinleştirme) toggle sistemli: Etkinleştirme özelliği kullanıcının adı 06Enes47 ise ve 06Enes47 olduğu doğrulandığı kullanıcıya özel şifre istenip "3ne$@rda" girerse şifreye, Enter basarak güçleri etkinleştirebilecek, Tekrar Enter Basarsa güçler kapanacak ve tuşlara bassa bile özellikler çalışmayacak ve kapalıyken güçlerde kapanacak
+
+
+şimdi numpad kısmındaki tuşlara geldik;
+
+* tuşu: (Gece Görüşü): toggle sistemli: gece görüşü verir
+
+- tuşu: (WayPoint) - tuşuna basılı tutarken numpad kısmından 123456789 tuşları ile kombolanırsa o komboladığı tuşa waypoint atar. NOT: sadece numpadteki sayı takımı tuşları ile çalışır ve waypointler boyutlar arası tp atabilmekte (F3 + C kombosunda verilen komutla aynı değerde waypoint değeri atayacak)
+
+
++ tuşu: (Waypoint TP) + tuşuna basılı tutarken numpad kısmındaki 123456789 tuşlari ile kombolanırsa ve o tuşlarda waypoint atandıysa, o kombolanan tuştaki waypointteki değeri çalıştırır ve oraya ışınlanır.
+
+
+0 tuşu: (Last Death TP) kullanıcnın en sön öldüğü yeri hatırlar ve numpad teki 0 tuşuna basarsa en son öldüğü yere ışınlanır.  
+
+
+Şimdi Burada Asıl Yeteneklere geldik, buradakiler kullanıcıyı daha çok dünyayı kullanan yapacak.
+
+
+B: (Switch) basılınca skiller değişecek, 1. mod, 2. mod, 3. mod, 4. mod, 5.mod diye. Her modda isimlendirme olacak ve kullanıcının ekranında belirtecek kaçıncı modda olduğunu söyleyecek, Skiller yani özel yetenekler her modda 4 tuş olmak üzere Z,X,C,V tuşlarında çalışacak. Aynı zamanda kullanıcının ekranında sol orta kısımda skillerin ismi display edilecek
+NOT: Moda göre z,x,c,v farklı görevleri olacak
+
+"1. Mod: Savaş Modu"
+
+Z: (Ok Yağmuru) kullanıcının etrafında ok çağırır ve baktığı yere doğru oku fırlatır, Z ye basılı tutarsa daha fazla ok çağrılıp daha hızlı taramaya başlar, yere düşen oklar 3 saniye sonra yok olsun. okların çağrılacağı yerler oyuncunun üstünde veya yanlarında çıkacak, zeminle 1 blok mesafesi olacaktır.
+
+
+X: (Alev Topu) Patlayan bir alev topu gönderir, Kullanıcıya zarar vermeyecek onun yerine patladığı açıya göre ileriye fırlatacak.
+
+
+C: (Lazer Işını) Basılı Tutulduğunda İleriye doğru İşerat Feneri "Beacon" eşyasından çıkın ışına atar ve arka arkaya hasar verir. saniye başına vurulan hasar 300ms lik zehir 4 efekti gibi vuracak ve eğer ışın bloğa bakıyorsa o bloğun sertiliğine göre blokları kırar, kırma gücü nethirite kazma,balta,kürek ve makasa eşittir. Aynı Zamanda vurduğu mobu yakar. İleriye Doğru lazer atarken kullanıcının head kısmından ateş edilecek ama ortadaki ilmece göre gidecek.
+
+
+V: (Telekeniz) Basılı tutulduğunda baktığı mobu veya entityi kaldırır ve istediği yere taşıyabilecek, eğer bir mobu taşarken faredeki Tekerlek tuşuna basarsa tuttuğu mobu bırakıp uzağa fırlatacak. tuttuğu mobla arasında 5 blok mesafe olacak max, scroll ile yakınlıştırılıp uzaklaştırabilecek ve scrolla iş yaparken kullanıcı bir mobu tutuyorsa hotbardaki scroll eylemleri mobu bırakana kadar devre dışı olacaktır
+
+
+"2. Mod: Elemental Modu"
+
+
+Z: (Alev Nefesi) Basılı tutulduğunda kullanıcı 3 blok ilediye doğru ateş partikülleri tükürür ve vurduğu entityi geriye doğru 1 blok geriye fırlatır ve yakar ve hasar verir.
+
+
+X: (Yıldırım) Kullanıcının baktığı yere doğru yıldırım çağırır ve kullanıcıya zarar vermez.
+
+
+C: (Buzul Çağ) 15 blok etrafındaki her mobu dondurur, 3x3x3 alanlık buzdan bir yere sıkıştırır ve mob orda donarak ve sıkışarak ölür ve mob hiçbirşey yapamaz "{NoAI} moduna geçecek yani" ve dondurulan mobun veya entitynin veya oyuncunun etrafındaki buzlar kırılana kadar orada ölüme terk eder, kullanıcıyı etkilemez. Eğer (Alev Nefesi) ile donan mobla etkileşime girerse mobun buzları yavaş yavaş çözülecek ve mob kurtalacak
+
+
+
+V: (Çürüme) etrafında siyah partiküller çıkarır ve 20 blok etrafındaki her mobba 10 saniye wither 4 efekti verir, o alandaki çimenleri toprağa çevirir, odunları soyulmuş oduna döndürür, suları cama gri boyalı cama çevirir, yaprakları yok eder, çimenleri yok eder, tohumları yok eder, fidanları kurumuş çalıya çevirir, karları anında eritir, buzları eritir, meşaleleri söndürür, redstone ve eşyalrının enerjisini keser
+
+
+"3. Mod: Yıkım Modu"
+
+
+Z: (İleri Atılma) kullanıcı ileriye doğru 15 blok atılır(kameraya göre değil dümdüz gidecek) atılırken bir moba çarparsa moba 45 kalp hasar verir ve ölmezse geriye doğru savurma 4 büyüsü kadar geriye uçursun, eğer 15 blok sonunda bir moba çarpmassa bir anda etrafını patlatır ve 25 kalp hasar verir. atılırken önündeki 3x3 alanlık blokları kırar
+
+
+X: (Ağır Yumruk) kullanıcı bir normal yumruk atma eventi gerçekleştirir ama yumruk atıldıktan sonra ilerideki sırayla 1x1,2x2,4x4,8x8,16x16,20x20 genişlikteki alanı yok eder ve vurduğu moblara sırayla 100 kalp,75 kalp,50 kalp,25 kalp,15 kalp, 10 kalp hasar verir(Bu özellik One Punch Man'den Saitama adlı karakterden referans alınmış, ona göre düzenlersin)
+
+
+C: (Evrenleri Kesen Kesik) kullanıcı kılıç savurma saldırı yapar ama önündeki 5 blok mesafedeki tüm blokları kırar ve moblara 60 kalp hasar verir. Kırdığı bloklar yere düşer ve HER BLOĞU KIRABİLMEKTEDİR, bedrock a saldırı yaparsa bedrock kırılır ve yere item olarak düşer, eğer end portalı çerçevesi kırarsa aynı şekilde oda düşer, yani kısaca her şeyi kırabilmektedir.
+
+
+
+V: (Aç Gözlülük) 15 blok mesafedeki tüm entitylere yerden evoker fangs ile saldırı yapar ve 10 kalp vurup yavaşlık ve wither 2 10 saniyelik bir efekt verir.
+
+
+
+
+
+"4. Mod: Dost Modu"
+
+
+Z: (Kangal Ordusu) toggle sistemli, Kullanıcıya Sadık 30 Süper Güçlü Evcil Köpek Çağırır. Köpeklerin sahip oldukları güçler;
+direnç 3, Yenilenme 3, Kuvvet 2, Sonsuz Kullanıcıyı takip etme mesafesi, hız 2, vurdukları mobları üzerinde bir değer bırakırlar, hepsinde ortaktır bu vuruş, eğer çağrılan op köpeklerden hernagibirisi bir moba vurursa sırayla üstende her 3 op köpek vuruşuna 1 yavaşlık efektine sahip olur, mesala tüm köpekler arka arkaya tek bir moba vurdular. mobun köpeklerden yediği hasar sayılır, eğer 3 kere ısırılırsa yavaşlık efekti alır ve birazdaha vururlarsa köpekler bu yaaşlık seviye artar, ama eğer köpekler 5 saniye boyunca vurmazlarsa o mob veya entity hızını geri kazanır. tekrar basınca Yok Olurlar
+
+
+X: (Axsolot Dünyası) toggle sistemli, 30 tane farklı renklerde( vanilyada sınırlı olduğundan bazıların rengi aynı olabilir ) axsolot çağırır ve bu aksolotlar güçlüdür; Axsolotlar Direnç 3, Yenilenme 3, kuvvet 2, ve aynı zamanda bir vex gibi uçabilmektedirler ve kullanıcıya sadıklardır, ve evcil köpek Ai'sine sahiplerdir. Tekrar basınca yok olurlar
+
+
+
+
+C: (Gölge At) toggle sistemli, Üzerinde Koruma 10 büyülü bir nethirite at zırhı olan siyah bir at gelir(siyah renk önemli :D) bu at hız değeri ve zıplama değeri çok yüksektir,saniyede 20 blok ve 6 blok yukarı zıplayabilen ve fall damage almayan bu at aynı zamanda suyu buza çevirebilir ve lavı obsidiyene çevirebilir. Tekrar Basınca Yok Olur
+
+
+
+V: (DÜnyanın En Güçlü Yaratığı: Warden) toggle sistemli, Herkes Karanlıkefekti uygulanır (kullanıcı dışında ve yakındakilere) ve warden çağrılma animasyonuyla kullanıcının arkasında warden çağrılır, çağrılırken warden çağrıcı bloğun ses efektide çıkar, warden çıktığında kullanıcıya hiçbir şekilde saldırmaz, Aynı Evcileştirilmiş Köpek Ai'sine sahiptir.
+warden öncelikli kuralı kullanıcıyı takip edip herşeyden korumak, ama bu warden zararsız moblara saldırmaz ancak kullanıcıya zarar veren moblara saldırır, aynı zamanda tüm zararlı moblara saldırır. Tekrar basınca wardenın tekrar saklanma animasyonu ile kaybolur ve yok olur. 
+
+
+"5. Mod: İlahi Mod"
+
+
+Z: (Made In Heaven) kullanıcının baktığı entityi veya mobu beyaz ışıklı efektlerle Tutar Ve Zorla Bedrockın Altna Kadar Götürür.
+
+X: (Domain Expansion: Infinity Dream) toggle sistemli, 15x15 blokluk alanda asla kırılamayan 3 blok kalınlıktaki duvardan oluşan bir küre oluşturur kullanıcının etrafında ve kullanıcı bu alanda haraket edebilirken, diğer içerdeki herşeyi Dondurur, içerde hiçbirşey yapamaz, Ai'leri anlık olarak ölür, ve alanda hiçbir şekilde ne haraket edebilir nede etkileşim kurabilir herşey kısıtlıdır. ancak alan kapatılana kadar  mobun herşeyi null dur, yanibeyni yıkanmış gibidir, o sırada aladaki kullanıcının üstündeki kötü efektler alınır ve canını fuller. tekrar basınca alan kapanır ve moblar tekrar eki ai sistemine döner ve haraket edebilirler.
+
+C: (This is my empirer. and this is my World) Baktığı mobu veya entityi Kullanıcıya itaat etmesine sağlar ve kullanıcının gönlünü alabilmesi için ve kullanıcın önünde eğilirtirir, eğer kullanıcı etkilenen moba vurursa mob tek yer ve chate mesaj ölüm mesajı gelir. Örn:(İnek, Enes'in gönlünü kazanamadı ve sonsuz acıya gönderilidi…) ama eğer kullanıcı sağ tıklarsa, Mahkumun gönlü alınmıştır ve bundan sonra Kullanıcıya Evcil bir köpek ai'sine sahiptir, ama eğer kullanıcı eğilip sağ tıklarsa mahkumu affetmiştir demektir ve mobun veya entityinin Ai'si silinir ve Dost Bir Varlık Gibi Etrafta Takılır. 
+NOT: Seçilen Mob O Sırada itaat etmeye çalışırken haraket edemez, sadece yüzü kullanıcıya bakar, ve hiçbir şekilde ne saldırı yapabilir nede etkileşim kurabilir.
+
+
+
+
+
+V: (The Real Ending…) Kullanıcının Altında Netherite Taht oluşur ve kullanıcı ölümsüzlük kazanıp tahtına oturup, Chate kullanıcın adıyla şöyle yazar:
+
+Bu Dünyada bana mutluluk yoksa... ve benim yaşamamak için bir sebebim yoksa, bu dünyada kimse yaşayamaz, Bu Dünyanın GERÇEK SONUNU GETİRECEM. 
+
+yazar ve 2 saniye sonra gökten Yere 100x100 alanlık etrafa sürekli alev topu bombaları yağmaya başlar, bu yağmur 30 saniye sonra yağmur biter ve kullanıcının ölümsüzlüğü kalkar.
+
+
+
+
+
+
+
+
+
+NOT: Scan Yapan Özelliklerde Sürekli yapma, 5 tick interval kullan. Birçok yeteniği planladım, sende mümkün olabildiğince yapmaya çalış, aynı zamanda bazı ses efktleri ve görüş efktlerini belirtim, geri kalan tüm efektler senin tercihine kalmıştır. 
+
+
+
+
